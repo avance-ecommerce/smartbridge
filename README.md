@@ -70,13 +70,14 @@ dotnet add package SmartBridge.Optimizely.InriverConnector
 1. Install the package (above).
 2. Register it in your startup: `services.AddSmartBridge(_configuration);`
 3. Add your inriver connection details to settings (API URL, credentials, channel).
-4. Add your mapping configuration — generate proposals with the companion AI mapping assistant, or write it by hand.
-5. Run the sync job from Optimizely's Scheduled Jobs admin. Required database tables are created automatically the first time it runs.
+4. Add your mapping configuration — write it by hand, or generate proposals with the companion AI mapping assistant (available on request during Early Access — email us and we'll send it).
+5. Run the sync job from Optimizely's Scheduled Jobs admin. Required database tables are created automatically the first time it runs (if your site's SQL login lacks DDL rights, have your DBA run the idempotent script shipped in the package's `tools/` folder — also in [`onboarding/`](onboarding/) here).
 
 ## Roadmap to 1.0
 
 - In-plugin admin UI, including a mapping review screen and a guided onboarding wizard
 - Multi-owner media support
+- Deletion propagation — removing entities/media in inriver removes them from the catalog
 - Alt-text module — AI-generated, multi-language alt text for product images
 - Commercial licensing and self-serve purchasing
 
