@@ -79,9 +79,9 @@ Full instructions, including the headless/hand-written-mapping path, ship as `PA
 
 ## Licensing
 
-SmartBridge is free on development and demo hostnames — `localhost`, IP addresses, `*.local`, DXP platform hostnames, and Azure App Service hostnames. A live shop hostname starts a 60-day trial at the first sync; after that, a license key keeps it running, and test and staging sites on your own domain share your shop's key. Get a key from the portal at [https://smartbridge.com/en/portal/](https://smartbridge.com/en/portal/), or by emailing [contact@smartbridge.com](mailto:contact@smartbridge.com).
+SmartBridge is free on development and demo hostnames — `localhost`, IP addresses, `*.local`, DXP platform hostnames, and Azure App Service hostnames. A live shop hostname starts a 60-day trial at the first sync; after that, a license key keeps it running, and test and staging sites on your own domain share your shop's key. Get a key from the portal at [https://getsmartbridge.com/en/portal/](https://getsmartbridge.com/en/portal/), or by emailing [contact@getsmartbridge.com](mailto:contact@getsmartbridge.com).
 
-See [https://smartbridge.com](https://smartbridge.com) for pricing and details.
+See [https://getsmartbridge.com](https://getsmartbridge.com) for pricing and details.
 
 ## Not in 1.0
 
@@ -92,7 +92,7 @@ See [https://smartbridge.com](https://smartbridge.com) for pricing and details.
 ## Support & contact
 
 - **Issues & feature requests:** use this repository's issue tracker.
-- **Everything else — licensing, demos, questions:** [contact@smartbridge.com](mailto:contact@smartbridge.com)
+- **Everything else — licensing, demos, questions:** [contact@getsmartbridge.com](mailto:contact@getsmartbridge.com)
 
 ---
 
