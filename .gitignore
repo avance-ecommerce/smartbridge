@@ -22,3 +22,6 @@ artifacts/
 *.suo
 .DS_Store
 Thumbs.db
+
+# Brainstorm visual-companion sessions (mockups) — internal
+.superpowers/
