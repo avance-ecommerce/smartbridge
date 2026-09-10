@@ -2,13 +2,15 @@
 
 **The AI-assisted inriver PIM → Optimizely Commerce connector.**
 
-SmartBridge syncs your product data and media from inriver into the Optimizely Commerce catalog — distributed via NuGet, configured in an afternoon, not integrated over months. AI assists where integrations hurt most: filling in your field mapping at setup, checked against your real inriver model and Optimizely content types before you ever see it.
+SmartBridge syncs product data and media from inriver PIM into Optimizely Commerce Connect. It runs inside your site, with guided field mapping, configurable conversions and previews before you sync. AI can suggest connections based on your actual inriver model and Optimizely content types.
+
+[Product and pricing](https://getsmartbridge.com/en/) · [Installation guide](https://getsmartbridge.com/en/guides/inriver-optimizely-integration/) · [Field mapping and conversions](https://getsmartbridge.com/en/guides/field-mapping/) · [Svenska guider](https://getsmartbridge.com/sv/guides/)
 
 ---
 
 ## Why SmartBridge
 
-Optimizely's official inriver connector is deprecated. The alternatives are custom agency builds on every project or generic iPaaS subscriptions with weeks of setup. SmartBridge is a product instead: a supported, self-serve connector built by people who work with both platforms.
+SmartBridge helps you configure supported catalog mappings through the Optimizely admin interface. Check compatible fields, set conversion rules and preview examples from inriver before applying your mapping. Your developer installs the packages; the guided screens then help you manage the connection.
 
 - **Everything except price and stock.** Products, variants, category structure, relations, attributes, and media — images and documents included — flow from your inriver channel into your Optimizely Commerce catalog, with both new records and updates to existing ones handled automatically.
 - **Runs inside your own site.** Standard Optimizely scheduled jobs, no middleware, no extra hosting — works in dev, stage, and on your live shop out of the box.
@@ -19,9 +21,9 @@ Optimizely's official inriver connector is deprecated. The alternatives are cust
 
 - **Catalog and media sync, creates and updates.** New products, variants, and categories are created in Optimizely Commerce, and existing ones stay current as inriver changes — relations, attributes, and the full media set (images and documents) included.
 - **Five-step guided setup, inside the CMS.** Add SmartBridge to your CMS top menu and it walks you through connecting inriver, connecting your own Azure OpenAI, choosing what to sync, connecting fields, and running your first sync — each step checked for real, not just an instruction to trust it worked.
-- **A drag-or-pick field editor.** AI fills every slot with a first-pass mapping automatically; you fix anything by dragging the right inriver field onto a slot, or by clicking a slot to pick from a list.
+- **A drag-or-pick field editor.** Review AI suggestions, drag a source field onto a compatible destination, or pick a field from a list. Configure number, date, yes/no, list and text conversions and preview sample values without entering product IDs.
 - **A Home screen that tells you what's happening.** Sync status, tracked entity and media counts, a needs-attention list for anything retrying, recent job runs, and a "sync now" button that runs the job in the background.
-- **Checks before anything is written.** A run starts by checking the field mapping — a shop field connected twice, or text going into a number field, stops the run with a plain-language message before a single product is touched.
+- **Checks before anything is written.** A run starts by checking the field mapping. A destination connected twice, or an incompatible connection without a supported conversion, stops the run with an explanation. Conversion failures are reported for the affected record before its catalog write.
 - **Delta sync with retry.** Hash-based change detection means only what actually changed is written back to Commerce; items that fail are listed on Home with the reason and retried automatically on every run until they clear.
 - **Any inriver language set.** Works regardless of how many languages your inriver channel uses, including a configurable language map to match, rename, or drop languages between inriver and Optimizely.
 - **Offline license check.** A license key is bound to your live shop hostnames and an end date, and checked entirely inside the plugin — see [Licensing](#licensing) below.
@@ -47,7 +49,7 @@ inriver PIM ──REST──▶ SmartBridge (inside your Optimizely site) ──
 ```
 
 1. **Connect** — enter your inriver API details and your Azure OpenAI details on the SmartBridge setup screen; each is checked before you move on.
-2. **Map** — the AI first pass fills every field, and you fix anything by dragging or picking. Prefer to skip AI entirely? Map by hand instead.
+2. **Map** — review the AI suggestions or map by hand. Configure conversions where needed, preview sample results and choose **Use for sync**.
 3. **Sync** — a scheduled job inside your Optimizely site keeps the catalog current, writing back only what hash-based change detection says actually changed.
 
 ## Requirements
