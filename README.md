@@ -1,10 +1,10 @@
 # SmartBridge
 
-**The AI-assisted inriver PIM → Optimizely Commerce connector.**
+**The free, AI-assisted inriver PIM → Optimizely Commerce connector.**
 
 SmartBridge syncs product data and media from inriver PIM into Optimizely Commerce Connect. It runs inside your site, with guided field mapping, configurable conversions and previews before you sync. AI can suggest connections based on your actual inriver model and Optimizely content types.
 
-[Product and pricing](https://getsmartbridge.com/en/) · [Installation guide](https://getsmartbridge.com/en/guides/inriver-optimizely-integration/) · [Field mapping and conversions](https://getsmartbridge.com/en/guides/field-mapping/) · [Svenska guider](https://getsmartbridge.com/sv/guides/)
+[Product](https://getsmartbridge.com/en/product/) · [Free for every shop](https://getsmartbridge.com/en/pricing/) · [Get your free key](https://getsmartbridge.com/en/portal/free-key/) · [Installation guide](https://getsmartbridge.com/en/guides/inriver-optimizely-integration/) · [Field mapping and conversions](https://getsmartbridge.com/en/guides/field-mapping/) · [Images and documents](https://getsmartbridge.com/en/guides/inriver-media-sync/) · [Svenska guider](https://getsmartbridge.com/sv/guides/)
 
 ---
 
@@ -81,9 +81,11 @@ Full instructions, including the headless/hand-written-mapping path, ship as `PA
 
 ## Licensing
 
-SmartBridge is free on development and demo hostnames — `localhost`, IP addresses, `*.local`, DXP platform hostnames, and Azure App Service hostnames. A live shop hostname starts a 60-day trial at the first sync; after that, a license key keeps it running, and test and staging sites on your own domain share your shop's key. Get a key from the portal at [https://getsmartbridge.com/en/portal/](https://getsmartbridge.com/en/portal/), or by emailing [contact@getsmartbridge.com](mailto:contact@getsmartbridge.com).
+SmartBridge is free for every shop — all features and updates, no payment. A free license key tells us who uses SmartBridge, so we can support you and tell you about updates.
 
-See [https://getsmartbridge.com](https://getsmartbridge.com) for pricing and details.
+Development and demo hostnames need no key at all — `localhost`, IP addresses, `*.local`, DXP platform hostnames, and Azure App Service hostnames. A live shop hostname starts a 60-day period at the first sync; after that, your free key keeps it running, and test and staging sites on your own domain share your shop's key. Get your free key at [https://getsmartbridge.com/en/portal/free-key/](https://getsmartbridge.com/en/portal/free-key/): enter your company and live shop hostnames and the key is ready at once. It is valid for 12 months and renews for free.
+
+See [why SmartBridge is free](https://getsmartbridge.com/en/pricing/) and the [license terms](https://getsmartbridge.com/en/license/).
 
 ## Not in 1.0
 
